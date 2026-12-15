@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Radio Macaronesia</title>
+        <link>https://radiomacaronesia.com</link>
+        <description>Podscast sobre misterio, naturaleza, historia y cultura de Canarias.</description>
+        <language>es-Es</language>
+        <copyright>© 2026 Radio Macaronesia</copyright>
+        <generator>Generado en el modulo de Lenguaje de Marcas</generator>
+        <ttl>60</ttl>
+        
+        <item>
+            <title>La isla de San Borondón</title>
+             <link>https://radiomacaronesia.com/san-borondon</link>
+
+             <description>
+                Hablamos sobre el misterio de la isla de San Borondón ¿existe de verdad?
+                Traemos al experto Sergio álvarez para hablar sobre la incognita que existe sobre la isla de San Borondon
+                Se recomienda escucharlo con auriculares
+             </description>
+             <category>Leyendas Canaria</category>
+             <guid isPermaLink="false">episodio-macaronesia-001</guid>
+             <pubDate>Mon, 14 Dec 2026 15:03:00</pubDate>
+              <enclosure url="http://127.0.0.1:5500//audio/episodio-001.mp3" 
+                        length="1278384"
+                        type="audio/mpeg">
+            </enclosure>
+        </item>
+
+         <item>
+            <title>La leyenda de los tibicenas</title>
+             <link>https://radiomacaronesia.com/tibicenas</link>
+             <description>Hablamos sobre la mitologia aborigen que trata sobre perros oscuros o mirada rojiza</description>
+             <category>Misterio &amp; leyendas</category>
+             <guid isPermaLink="false">episodio-macaronesia-002</guid>
+             <pubDate>Mon, 14 Dec 2026 15:10:00</pubDate>
+             <enclosure url="http://127.0.0.1:5500//audio/episodio-002.mp3" 
+                        length="1278384"
+                        type="audio/mpeg">
+            </enclosure>
+        </item>
+
+        <item>
+            <title>La niña de las peras</title>
+             <link>https://radiomacaronesia.com/la-niña-peras</link>
+             <description>Hablamos sobre la leyenda del Baranco de Badajoz situado en el municipio de Guimar</description>
+             <category>Misterio</category>
+             <guid isPermaLink="false">episodio-macaronesia-003</guid>
+             <pubDate>Mon, 14 Dec 2026 15:06:00</pubDate>
+              <enclosure url="http://127.0.0.1:5500//audio/episodio-003.mp3" 
+                        length="1278384"
+                        type="audio/mpeg">
+            </enclosure>
+        </item>
+    </channel>
+</rss>
